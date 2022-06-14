@@ -15,9 +15,12 @@
 
 ## Configuration
 Config file at `C:\Program Files (x86)\Steam\steamapps\common\Drift86 V3\BepInEx\config\_D86Plugin.cfg`
+
+In-Game Config Menu (Default F5)
+
 #### Settings
-- FreeCamera Key
-- FreeCamera Speed
+- FreeCamera Key (Default F)
+- FreeCamera Speed (Default 20)
 - Realtime Reflections On or Off
 
 
